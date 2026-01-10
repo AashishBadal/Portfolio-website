@@ -3,28 +3,28 @@ import { FaExternalLinkAlt, FaGithub } from 'react-icons/fa';
 
 const Projects = () => {
   const projects = [
-    {
-      name: 'E-Commerce Dashboard',
-      image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
-      description: 'A comprehensive e-commerce dashboard with real-time analytics, product management, and order tracking built with React and Chart.js.',
-      liveLink: 'https://ecommerce-demo.netlify.app',
-      githubLink: 'https://github.com/username/ecommerce-dashboard'
-    },
-    {
-      name: 'Task Management App',
-      image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
-      description: 'A collaborative task management application with drag-and-drop functionality, team collaboration features, and real-time updates.',
-      liveLink: 'https://taskapp-demo.netlify.app',
-      githubLink: 'https://github.com/username/task-manager'
-    },
-    {
-      name: 'Weather Forecast App',
-      image: 'https://images.unsplash.com/photo-1592210454359-9043f067919b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
-      description: 'A beautiful weather application with 7-day forecasts, location-based weather, and interactive maps using OpenWeather API.',
-      liveLink: 'https://weatherapp-demo.netlify.app',
-      githubLink: 'https://github.com/username/weather-app'
-    }
-  ];
+  {
+    name: 'Swasthya Sewa - Doctor Appointment System',
+    image: 'D:/react/portfolio/src/assets/daps.png',
+    description: 'A full-stack doctor appointment booking system built with MERN stack during a hackathon. Features include role based user authentication, appointment scheduling, doctor profiles',
+    liveLink: 'https://swasthya-sewa-demo.netlify.app',
+    githubLink: 'https://github.com/AashishBadal/Doctor_Appointment_System'
+  },
+  {
+    name: 'Quick AI - AI SaaS Platform',
+    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
+    description: 'A full-stack AI SaaS platform offering 6 AI tools: article generation, blog title generation, resume review, image generation, background removal, and object removal. Built with modern AI integrations.',
+    liveLink: 'https://quickai-demo.netlify.app',
+    githubLink: 'https://github.com/AashishBadal/QuickAi'
+  },
+  {
+    name: 'Resume Builder Pro',
+    image: 'https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
+    description: 'A modern resume builder application built with React.js and Tailwind CSS. Features  real-time preview, and PDF export functionality.',
+    liveLink: 'https://resume-builder-demo.netlify.app',
+    githubLink: 'https://github.com/AashishBadal/ResumeBuilder'
+  },
+];
 
   return (
     <section id="projects" className="py-20 bg-gray-50">
@@ -42,13 +42,13 @@ const Projects = () => {
               key={index} 
               className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
             >
-              <div className="h-48 overflow-hidden">
+              {/* <div className="h-48 overflow-hidden">
                 <img 
                   src={project.image} 
                   alt={project.name}
                   className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
                 />
-              </div>
+              </div> */}
               
               <div className="p-6">
                 <h3 className="text-xl font-bold mb-3 text-gray-800">
@@ -59,7 +59,7 @@ const Projects = () => {
                 </p>
                 
                 <div className="flex justify-between items-center">
-                  <a
+                  {/* <a
                     href={project.liveLink}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -67,7 +67,7 @@ const Projects = () => {
                   >
                     Live Demo
                     <FaExternalLinkAlt className="ml-2" />
-                  </a>
+                  </a> */}
                   
                   <a
                     href={project.githubLink}

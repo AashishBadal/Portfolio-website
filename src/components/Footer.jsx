@@ -21,7 +21,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           {/* Brand Column */}
           <div>
-            <h3 className="text-2xl font-bold mb-4 text-blue-400">DevPortfolio</h3>
+            <h3 className="text-2xl font-bold mb-4 text-blue-400">AashishBadal</h3>
             <p className="text-gray-400 mb-4">
               Passionate frontend developer crafting beautiful, functional, and user-friendly web applications.
             </p>
@@ -68,10 +68,10 @@ const Footer = () => {
           <div>
             <h4 className="text-lg font-semibold mb-4">Contact Info</h4>
             <div className="space-y-3 text-gray-400">
-              <p className="flex items-center">
+              <a href='mailto:aashishbadal4@gmail.com' className="flex items-center">
                 <FaEnvelope className="mr-3" />
                 aashishbadal4@gmail.com
-              </p>
+              </a>
             </div>
           </div>
         </div>
