@@ -68,17 +68,17 @@ const Footer = () => {
           <div>
             <h4 className="text-lg font-semibold mb-4">Contact Info</h4>
             <div className="space-y-3 text-gray-400">
-              <a href='mailto:aashishbadal4@gmail.com' className="flex items-center">
+              <p className="flex items-center">
                 <FaEnvelope className="mr-3" />
                 aashishbadal4@gmail.com
-              </a>
+              </p>
             </div>
           </div>
         </div>
 
         {/* Copyright */}
         <div className="border-t border-gray-800 pt-8 text-center text-gray-500">
-          <p>&copy; {new Date().getFullYear()} DevPortfolio. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} AashishBadal. All rights reserved.</p>
         </div>
       </div>
     </footer>
