@@ -4,23 +4,20 @@ import { FaExternalLinkAlt, FaGithub } from 'react-icons/fa';
 const Projects = () => {
   const projects = [
     {
-      name: 'Swasthya Sewa - Doctor Appointment System',
-      image: 'D:/react/portfolio/src/assets/daps.png',
-      description: 'A full-stack doctor appointment booking system built with MERN stack during a hackathon. Features include role based user authentication, appointment scheduling, doctor profiles',
-      githubLink: 'https://github.com/AashishBadal/Doctor_Appointment_System'
+      name: 'ABSTORE - Electronics E-Commerce',
+      image: 'D:/react/Portfolio-website-main/Portfolio-website-main/src/assets/abstore.svg',
+      description: 'A full-featured electronics store with category filtering, real-time search, and a persistent cart system. Built with React and Tailwind CSS using a component-based architecture.',
+      liveLink: 'https://react-ecommerce-psi-two.vercel.app/',
+      githubLink: 'https://github.com/AashishBadal/react-ecommerce',
+      tags: ['React', 'Tailwind', 'Context API']
     },
     {
-      name: 'Quick AI - AI SaaS Platform',
-      image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
-      description: 'A full-stack AI SaaS platform offering 6 AI tools: article generation, blog title generation, resume review, image generation, background removal, and object removal. Built with modern AI integrations.',
-      githubLink: 'https://github.com/AashishBadal/QuickAi'
-    },
-    {
-      name: 'Resume Builder Pro',
-      image: 'https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
-      description: 'A modern resume builder application built with React.js and Tailwind CSS. Features  real-time preview, and PDF export functionality.',
-      liveLink: 'https://freeresumebuilder-mu.vercel.app/',
-      githubLink: 'https://github.com/AashishBadal/ResumeBuilder'
+      name: 'ProChef - Recipe Finder',
+      image: 'D:/react/Portfolio-website-main/Portfolio-website-main/src/assets/prochef.png',
+      description: 'A culinary exploration app fetching data from TheMealDB API. Features country-based filtering, ingredient search, and a responsive slider for dish browsing.',
+      liveLink: 'https://recipe-finder-one-beta.vercel.app/',
+      githubLink: 'https://github.com/AashishBadal/recipe-finder',
+      tags: ['React', 'Fetch API', 'Tailwind']
     },
   ];
 
@@ -31,14 +28,14 @@ const Projects = () => {
           Featured Projects
         </h2>
         <p className="text-gray-600 text-center mb-12 max-w-2xl mx-auto">
-          Here are some of my recent projects that showcase my skills and expertise
+          Showcasing my ability to build complex logic, integrate APIs, and create seamless user experiences.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
             <div
               key={index}
-              className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
+              className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 flex flex-col"
             >
               {/* <div className="h-48 overflow-hidden">
                 <img 
@@ -48,23 +45,33 @@ const Projects = () => {
                 />
               </div> */}
 
-              <div className="p-6">
+              <div className="p-6 flex-grow flex flex-col">
                 <h3 className="text-xl font-bold mb-3 text-gray-800">
                   {project.name}
                 </h3>
-                <p className="text-gray-600 mb-4">
+                <p className="text-gray-600 mb-4 text-sm flex-grow">
                   {project.description}
                 </p>
-                <div className="flex justify-between items-center">
+                
+                {/* Optional Tech Tags */}
+                <div className="flex flex-wrap gap-2 mb-6">
+                  {project.tags?.map((tag, i) => (
+                    <span key={i} className="px-2 py-1 bg-blue-50 text-blue-600 text-xs font-semibold rounded">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+
+                <div className="flex justify-between items-center mt-auto">
                   {project.liveLink && (
                     <a
                       href={project.liveLink}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center text-blue-600 hover:text-blue-700 font-medium"
+                      className="inline-flex items-center text-blue-600 hover:text-blue-700 font-medium transition-colors"
                     >
                       Live Demo
-                      <FaExternalLinkAlt className="ml-2" />
+                      <FaExternalLinkAlt className="ml-2 text-xs" />
                     </a>
                   )}
 
